@@ -1,5 +1,5 @@
 
-Each message is composed of three components:  𝑇_𝐴𝐷 , the access delay, 𝑇_𝑇 the talk time, and 𝑇_𝑀2𝐸 , the M2E latency. 
+### Each message is composed of three components:  𝑇_𝐴𝐷 , the access delay, 𝑇_𝑇 the talk time, and 𝑇_𝑀2𝐸 , the M2E latency. 
 
 SO the end 2 end overall message transport time is then.
 
@@ -13,5 +13,5 @@ And Overall Session duration
 
 where 𝑻𝒎,𝒊 and 𝑻𝒊𝒎,𝒊 are the ith message duration and inter-message duration respectively. 
 
-Both the talk time and the inter-message duration are modeled as independent exponential random variables
+## Both the talk time and the inter-message duration are modeled as independent exponential random variables
 
