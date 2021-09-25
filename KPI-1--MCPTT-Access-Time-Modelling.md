@@ -12,5 +12,5 @@
 
 ### To view the codes CLICK on the LINK [KPI1-AccessTime_Codes](https://github.com/shariquemohammad/MCPTT/blob/main/mcptt_kpi1_test2.py)
 
-### To view the Final Plot CLICK on the LINK [KPI1-AccessTime-Final Plot](https://github.com/shariquemohammad/MCPTT/blob/main/kpi1.png)
+### To view the Final Plot CLICK on the LINK [KPI1-AccessTime_Plot](https://github.com/shariquemohammad/MCPTT/blob/main/kpi1.png)
 
